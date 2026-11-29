@@ -1,3 +1,11 @@
+<div align="center">
+
+![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Architecture](https://img.shields.io/badge/Architecture-MVVM-orange?style=for-the-badge)
+
+</div>
 📍 QuickNear – Hyperlocal Nearby Discovery Android App
 
 🚀 GitHub Repository:
