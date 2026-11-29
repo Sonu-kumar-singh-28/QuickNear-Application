@@ -177,6 +177,10 @@ GOOGLE_MAPS_API_KEY=YOUR_API_KEY
 
 ---
 
+## Contributors
+
+This project is developed collaboratively by Android developers.
+
 ## 👨‍💻 Developer
 
 **Sonu Kumar Singh**
